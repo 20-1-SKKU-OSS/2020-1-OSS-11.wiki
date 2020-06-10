@@ -25,7 +25,7 @@ The Fuck은 터미널 커맨드 입력창에서 오류가 났을때 자동으로
 
 이름: 김민철 / 학번: 2019310854 / 이메일: sdasasq@gmail.com / Github ID: sdasasqkim
 
-      
+    정적페이지 활성화, ppt 제작 및 발표  
 
 이름: 안영태 / 학번: 2015313102 / 이메일: youngtea93@gmail.com / Github ID: youngtae47
 
