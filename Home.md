@@ -35,7 +35,7 @@ The Fuck은 터미널 커맨드 입력창에서 오류가 났을때 자동으로
 
     rule 추가(코드 수정), wiki 관리, 정적페이지 post 추가, ppt 제작 및 발표
 
-이름: 조건희 / 학번: 2018313255 / 이메일: rafik57@g.skku.edu / Github ID: Jokuna
+이름: 조건희 / Github ID: Jokuna
 
     rule 추가(코드 수정), 정적페이지 post 추가, ppt 제작 및 발표
 
